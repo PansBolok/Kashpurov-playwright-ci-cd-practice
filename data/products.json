@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "title": "Essence Mascara Lash Princess",
+    "expectedPrice": 9.99
+  },
+  {
+    "id": 2,
+    "title": "Eyeshadow Palette with Mirror",
+    "expectedPrice": 19.99
+  },
+  {
+    "id": 999,
+    "title": "Non-existent product",
+    "expectedPrice": 0
+  }
+]
